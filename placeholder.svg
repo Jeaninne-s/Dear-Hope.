@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700">
+<rect width="600" height="700" fill="#F7F2EA"/>
+<path d="M260 290V220a40 40 0 0 1 80 0v70M260 290h80" fill="none" stroke="#BF817A" stroke-width="9" stroke-linecap="round"/>
+<path d="M300 270c-8-8-24-16-24-30 0-14 18-19 24-7 6-12 24-7 24 7 0 14-16 22-24 30Z" fill="#BF817A"/>
+<text x="300" y="370" text-anchor="middle" fill="#40322D" font-family="Georgia,serif" font-size="48">dear hope.</text>
+<text x="300" y="410" text-anchor="middle" fill="#8C8179" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">WEAR A LITTLE HOPE</text>
+</svg>

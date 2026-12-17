@@ -335,23 +335,15 @@ dialog::backdrop { background: rgba(48,37,32,.55); backdrop-filter: blur(2px); }
 }
 
 
-/* Dear Hope — sección de segunda mano */
-.secondhand-section {
-  padding-top: 76px;
-  padding-bottom: 78px;
-  background: var(--cream);
-}
-.secondhand-section .section-heading { margin-bottom: 30px; }
-.secondhand-section .product-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
-.secondhand-card .product-image-wrap { background: #eee5dd; }
-.secondhand-card .product-badge { background: var(--cocoa); }
-.product-stock-note { margin: 7px 0 0; color: #9a8a80; font-size: .62rem; line-height: 1.4; }
-.price-pending { font-size: .74rem; color: var(--rose-dark); }
-.secondhand-note { margin: 25px 0 0; color: #8b7a70; font-size: .72rem; line-height: 1.7; text-align: center; }
-@media (max-width: 1100px) {
-  .secondhand-section .product-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
-}
-@media (max-width: 760px) {
-  .secondhand-section { padding-top: 58px; padding-bottom: 60px; }
-  .secondhand-section .product-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px 11px; }
+/* Apartado solicitado de segunda mano: conserva la estética original Dear Hope. */
+.preloved-section { padding-top: 68px; padding-bottom: 74px; background: var(--cream); }
+.preloved-empty { min-height: 190px; padding: 34px 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #e4d8ce; background: rgba(255,253,250,.78); text-align: center; }
+.preloved-empty > span { color: var(--rose); font-family: "Playfair Display",serif; font-size: 2.2rem; }
+.preloved-empty h3 { margin: 8px 0 6px; font-family: "Playfair Display",serif; font-size: 1.45rem; font-weight: 500; }
+.preloved-empty p { max-width: 500px; margin: 0; color: var(--muted); font-size: .78rem; line-height: 1.7; }
+.product-stock-note { margin: 7px 0 10px; color: var(--muted); font-size: .67rem; }
+.product-price-line { flex-wrap: wrap; }
+@media (max-width: 700px) {
+  .preloved-section { padding-top: 48px; padding-bottom: 50px; }
+  .preloved-empty { min-height: 165px; }
 }
