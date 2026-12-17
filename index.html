@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f2ea">
+  <meta name="description" content="Dear Hope: ropa casual para mujeres, hombres y niños. Encuentra prendas que se sienten como hogar.">
+  <title>Dear Hope — Wear a little hope</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <span>Un detalle bonito para ti</span>
+    <span class="announcement-center">FREE SHIPPING en compras desde S/ 199 <span aria-hidden="true">♡</span></span>
+    <span class="announcement-right">Hecho para acompañarte</span>
+  </div>
+
+  <header class="header">
+    <button class="mobile-menu-button icon-button" id="mobileMenuButton" type="button" aria-label="Abrir menú">☰</button>
+    <a class="brand" href="#inicio" aria-label="Dear Hope, inicio">
+      <img src="assets/logo.svg" alt="Dear Hope">
+    </a>
+
+    <form class="search-box" id="searchForm" role="search">
+      <span aria-hidden="true">⌕</span>
+      <input id="searchInput" type="search" placeholder="Busca tu próxima prenda..." aria-label="Buscar productos">
+      <button type="submit">Buscar</button>
+    </form>
+
+    <div class="header-actions">
+      <button class="icon-button account-trigger" id="accountButton" type="button" aria-label="Mi cuenta">
+        <span class="line-icon" aria-hidden="true">♙</span><span class="action-label">Mi cuenta</span>
+      </button>
+      <button class="icon-button" id="favoritesButton" type="button" aria-label="Ver favoritos">
+        <span class="line-icon heart-icon" aria-hidden="true">♡</span><span class="action-label">Favoritos</span><b class="count" id="favoritesCount">0</b>
+      </button>
+      <button class="icon-button" id="cartButton" type="button" aria-label="Abrir carrito">
+        <span class="line-icon" aria-hidden="true">♧</span><span class="action-label">Bolsa</span><b class="count" id="cartCount">0</b>
+      </button>
+    </div>
+  </header>
+
+  <nav class="main-nav" id="mainNav" aria-label="Categorías principales">
+    <a class="nav-link active" href="#inicio">Inicio</a>
+    <button class="nav-link category-nav" data-category="Mujer" type="button">Mujer</button>
+    <button class="nav-link category-nav" data-category="Hombre" type="button">Hombre</button>
+    <button class="nav-link category-nav" data-category="Niños" type="button">Niños</button>
+    <a class="nav-link" href="#segunda-mano">Segunda mano</a>
+    <a class="nav-link" href="#catalogo">Novedades</a>
+    <a class="nav-link" href="#nuestra-esencia">Nuestra esencia</a>
+    <button class="nav-link sale-nav" id="saleNavButton" type="button">Sale ♡</button>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> EVERYDAY STYLE, FROM THE HEART</p>
+        <h1>Ropa que se siente <em>como hogar.</em></h1>
+        <p class="hero-description">Prendas bonitas, cómodas y hechas para acompañarte en cada momento. Un poquito de esperanza en cada look.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#catalogo">Descubrir colección <span>→</span></a>
+          <a class="text-link" href="#categorias">Conoce nuestras categorías</a>
+        </div>
+        <div class="hero-note"><span class="tiny-heart">♡</span> Style is for everyone. Hope is for every day.</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-main">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=88" alt="Look casual de la colección Dear Hope" onerror="this.src='assets/placeholder.svg'">
+        </div>
+        <div class="hero-photo-small">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=650&q=85" alt="Inspiración de moda casual" onerror="this.src='assets/placeholder.svg'">
+        </div>
+        <div class="hero-stamp"><span>made with</span><strong>♡</strong><span>hope</span></div>
+        <div class="hero-caption">THE LITTLE THINGS<br>MAKE A LOOK.</div>
+      </div>
+    </section>
+
+    <section class="promise-strip" aria-label="Beneficios de Dear Hope">
+      <div><span>♡</span><p>Looks para todos</p></div>
+      <i></i>
+      <div><span>✿</span><p>Detalles con cariño</p></div>
+      <i></i>
+      <div><span>⌂</span><p>Estilo que se siente hogar</p></div>
+    </section>
+
+    <section class="category-section section-wrap" id="categorias">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FIND YOUR FEEL-GOOD LOOK</p>
+          <h2>Un estilo para <em>cada uno.</em></h2>
+        </div>
+        <p class="heading-side-note">Porque todos merecemos sentirnos bien con lo que vestimos.</p>
+      </div>
+      <div class="category-grid">
+        <button class="category-card category-women" data-category="Mujer" type="button">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Colección de ropa para mujer" onerror="this.src='assets/placeholder.svg'">
+          <span class="category-card-shade"></span>
+          <span class="category-card-copy"><small>FEEL BEAUTIFUL</small><strong>For her</strong><span>Explorar mujer →</span></span>
+        </button>
+        <button class="category-card category-men" data-category="Hombre" type="button">
+          <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=900&q=85" alt="Colección de ropa para hombre" onerror="this.src='assets/placeholder.svg'">
+          <span class="category-card-shade"></span>
+          <span class="category-card-copy"><small>OWN YOUR STYLE</small><strong>For him</strong><span>Explorar hombre →</span></span>
+        </button>
+        <button class="category-card category-kids" data-category="Niños" type="button">
+          <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=900&q=85" alt="Colección de ropa para niños" onerror="this.src='assets/placeholder.svg'">
+          <span class="category-card-shade"></span>
+          <span class="category-card-copy"><small>LITTLE MOMENTS</small><strong>For little ones</strong><span>Explorar niños →</span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="catalog-section section-wrap" id="catalogo">
+      <div class="section-heading catalog-heading">
+        <div>
+          <p class="eyebrow">CURATED WITH LOVE</p>
+          <h2 id="catalogTitle">Piezas para <em>querer llevar.</em></h2>
+          <p class="section-subtitle">Encuentra ese básico especial o algo nuevo para probar.</p>
+        </div>
+        <button class="underlined-link" id="showAllButton" type="button">Ver toda la colección <span>→</span></button>
+      </div>
+
+      <div class="catalog-layout">
+        <aside class="filters-panel" id="filtersPanel">
+          <div class="filters-heading">
+            <h3>Filtrar por</h3>
+            <button type="button" id="clearFilters">Limpiar</button>
+          </div>
+          <div class="filter-group">
+            <label for="categoryFilter">Categoría</label>
+            <select id="categoryFilter">
+              <option value="Todos">Todas las categorías</option>
+              <option value="Mujer">Mujer</option>
+              <option value="Hombre">Hombre</option>
+              <option value="Niños">Niños</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="typeFilter">Tipo de prenda</label>
+            <select id="typeFilter"><option value="">Todos los tipos</option></select>
+          </div>
+          <div class="filter-group">
+            <label for="sizeFilter">Talla</label>
+            <select id="sizeFilter">
+              <option value="">Todas las tallas</option>
+              <option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option>
+              <option>2</option><option>4</option><option>6</option><option>8</option><option>10</option><option>12</option><option>14</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="colorFilter">Color</label>
+            <select id="colorFilter">
+              <option value="">Todos los colores</option>
+              <option>Negro</option><option>Blanco</option><option>Beige</option><option>Azul</option>
+              <option>Rosa</option><option>Verde</option><option>Gris</option><option>Multicolor</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>Precio (S/)</label>
+            <div class="price-inputs">
+              <input type="number" id="minPrice" min="0" placeholder="Mín." aria-label="Precio mínimo">
+              <span>—</span>
+              <input type="number" id="maxPrice" min="0" placeholder="Máx." aria-label="Precio máximo">
+            </div>
+          </div>
+          <div class="filter-group">
+            <label for="availabilityFilter">Disponibilidad</label>
+            <select id="availabilityFilter">
+              <option value="all">Todos</option>
+              <option value="available">Disponible</option>
+              <option value="unavailable">Agotado</option>
+            </select>
+          </div>
+          <div class="filter-footnote"><span>♡</span> Encuentra prendas para sentirte bien, todos los días.</div>
+        </aside>
+
+        <div class="products-area">
+          <div class="products-toolbar">
+            <p id="resultCount" aria-live="polite">Cargando prendas...</p>
+            <div class="toolbar-actions">
+              <button class="mobile-filter-button" id="mobileFilterButton" type="button">☷ Filtros</button>
+              <label for="sortFilter">Ordenar:</label>
+              <select id="sortFilter">
+                <option value="featured">Destacados</option>
+                <option value="newest">Más recientes</option>
+                <option value="priceLow">Precio: menor a mayor</option>
+                <option value="priceHigh">Precio: mayor a menor</option>
+                <option value="name">Nombre: A-Z</option>
+              </select>
+            </div>
+          </div>
+          <div class="active-filters" id="activeFilters"></div>
+          <div class="product-grid" id="productGrid"></div>
+          <div class="empty-state" id="emptyState" hidden>
+            <span>♡</span><h3>No encontramos esa prenda</h3>
+            <p>Intenta con otra búsqueda o cambia los filtros.</p>
+            <button class="button button-outline" id="resetEmpty" type="button">Ver toda la colección</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secondhand-section section-wrap" id="segunda-mano">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PRE-LOVED WITH LOVE</p>
+          <h2>Una segunda historia, <em>un nuevo look.</em></h2>
+          <p class="section-subtitle">Prendas seleccionadas para darles una nueva oportunidad, con el cariño de siempre.</p>
+        </div>
+        <p class="heading-side-note">Piezas únicas. Consulta su estado, talla y precio antes de coordinar tu pedido. ♡</p>
+      </div>
+      <div class="product-grid secondhand-grid" id="secondHandGrid"></div>
+      <p class="secondhand-note">Cada prenda de segunda mano es única. La disponibilidad, el estado y el precio se confirman antes de realizar el pedido.</p>
+    </section>
+
+    <section class="brand-story" id="nuestra-esencia">
+      <div class="story-image">
+        <img src="assets/brand-story.png" alt="Empaque y prendas de la marca Dear Hope">
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">A LITTLE NOTE FROM US</p>
+        <h2>Más que ropa,<br><em>un poquito de hogar.</em></h2>
+        <p>Dear Hope nace de una palabra que significa mucho: esperanza. Queremos que cada prenda te recuerde que los días cotidianos también merecen sentirse especiales.</p>
+        <p>Una tienda para compartir, regalar, combinar y encontrar algo que se sienta muy tuyo.</p>
+        <div class="signature">With love, <span>Dear Hope ♡</span></div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="newsletter-mark">♡</div>
+      <p class="eyebrow">A LITTLE LOVE IN YOUR INBOX</p>
+      <h2>Quédate cerquita.</h2>
+      <p>Recibe novedades, colecciones y pequeños detalles de Dear Hope.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Tu correo electrónico" required aria-label="Tu correo electrónico">
+        <button type="submit">Quiero recibir novedades →</button>
+      </form>
+      <small id="newsletterMessage" role="status">Sin spam, solo cosas bonitas.</small>
+    </section>
+  </main>
+
+  <footer class="footer" id="ayuda">
+    <div class="footer-main">
+      <div class="footer-brand-block">
+        <a class="brand footer-logo" href="#inicio"><img src="assets/logo.svg" alt="Dear Hope"></a>
+        <p>Everyday style, from the heart.</p>
+        <div class="social-links"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="TikTok">tk</a><a href="#" aria-label="Facebook">f</a></div>
+      </div>
+      <div><h3>Explore</h3><a href="#catalogo">Novedades</a><a href="#categorias">Mujer</a><a href="#categorias">Hombre</a><a href="#categorias">Niños</a><a href="#segunda-mano">Segunda mano</a></div>
+      <div><h3>Te ayudamos</h3><a href="#ayuda">Envíos y entregas</a><a href="#ayuda">Cambios y devoluciones</a><a href="#ayuda">Preguntas frecuentes</a><a href="#ayuda">Contáctanos</a></div>
+      <div><h3>Tu cuenta</h3><button type="button" id="footerAccountButton">Mi cuenta</button><button type="button" id="footerOrdersButton">Mis pedidos</button><button type="button" id="footerFavoritesButton">Mis favoritos</button></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Dear Hope. Made with ♡.</span><span>Wear a little hope.</span></div>
+  </footer>
+
+  <!-- Product details -->
+  <dialog class="product-dialog" id="productDialog">
+    <button class="dialog-close" type="button" data-close="productDialog" aria-label="Cerrar">×</button>
+    <div class="product-dialog-layout">
+      <div class="dialog-image"><img id="dialogImage" src="" alt=""></div>
+      <div class="dialog-info">
+        <p class="eyebrow" id="dialogCategory"></p>
+        <h2 id="dialogName"></h2>
+        <div class="dialog-rating" id="dialogRating"></div>
+        <p class="dialog-description" id="dialogDescription"></p>
+        <div class="dialog-price-line"><strong id="dialogPrice"></strong><del id="dialogOldPrice"></del></div>
+        <p class="dialog-stock" id="dialogStock"></p>
+        <div class="dialog-field"><label for="dialogSize">Talla</label><select id="dialogSize"></select></div>
+        <div class="dialog-field"><label for="dialogColor">Color</label><select id="dialogColor"></select></div>
+        <div class="dialog-field"><label for="dialogQuantity">Cantidad</label><input type="number" id="dialogQuantity" min="1" value="1"></div>
+        <button class="button button-dark full-button" id="dialogAddButton" type="button">Agregar a mi bolsa</button>
+        <p class="dialog-message" id="dialogMessage" role="status"></p>
+        <p class="shipping-note">♡ Un poquito de esperanza llegará hasta tu puerta.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Cart -->
+  <dialog class="side-dialog" id="cartDialog">
+    <div class="side-dialog-header">
+      <div><p class="eyebrow">YOUR LITTLE SELECTION</p><h2>Tu bolsa <span id="cartHeaderCount">(0)</span></h2></div>
+      <button class="dialog-close" type="button" data-close="cartDialog" aria-label="Cerrar">×</button>
+    </div>
+    <div class="side-dialog-body" id="cartItems"></div>
+    <div class="side-dialog-footer">
+      <div class="shipping-progress"><span id="shippingProgressText">Te faltan S/ 199.00 para obtener envío gratis.</span><div><i id="shippingProgressBar"></i></div></div>
+      <div class="cart-total-line"><span>Subtotal</span><strong id="cartSubtotal">S/ 0.00</strong></div>
+      <div class="cart-total-line"><span>Envío</span><strong id="cartShipping">Por calcular</strong></div>
+      <div class="cart-total-line total"><span>Total estimado</span><strong id="cartTotal">S/ 0.00</strong></div>
+      <button class="button button-dark full-button" id="goCheckoutButton" type="button">Continuar con mi compra →</button>
+      <p class="secure-note">Compra de demostración · No se realizará ningún cobro.</p>
+    </div>
+  </dialog>
+
+  <!-- Account -->
+  <dialog class="account-dialog" id="accountDialog">
+    <button class="dialog-close" type="button" data-close="accountDialog" aria-label="Cerrar">×</button>
+    <div class="account-content" id="accountContent">
+      <div class="account-symbol">♡</div>
+      <p class="eyebrow">WELCOME TO DEAR HOPE</p>
+      <h2>Qué lindo tenerte aquí.</h2>
+      <p>Ingresa tus datos para crear una sesión de demostración y consultar tus pedidos guardados en este navegador.</p>
+      <form id="accountForm">
+        <label for="accountName">Tu nombre</label><input id="accountName" type="text" placeholder="¿Cómo te llamas?" required>
+        <label for="accountEmail">Correo electrónico</label><input id="accountEmail" type="email" placeholder="hola@correo.com" required>
+        <button class="button button-dark full-button" type="submit">Continuar →</button>
+      </form>
+      <small>Esta versión es una demostración local; todavía no crea cuentas seguras en un servidor.</small>
+    </div>
+  </dialog>
+
+  <!-- Checkout -->
+  <dialog class="checkout-dialog" id="checkoutDialog">
+    <button class="dialog-close" type="button" data-close="checkoutDialog" aria-label="Cerrar">×</button>
+    <div class="checkout-content">
+      <p class="eyebrow">ALMOST YOURS</p>
+      <h2>Finaliza tu pedido.</h2>
+      <p class="checkout-intro">Completa tus datos para preparar tu pedido de Dear Hope.</p>
+      <form id="checkoutForm">
+        <div class="checkout-grid">
+          <div class="form-field"><label for="customerName">Nombre completo *</label><input id="customerName" required autocomplete="name"></div>
+          <div class="form-field"><label for="customerEmail">Correo electrónico *</label><input id="customerEmail" type="email" required autocomplete="email"></div>
+          <div class="form-field"><label for="customerPhone">Celular *</label><input id="customerPhone" type="tel" required autocomplete="tel" placeholder="999 999 999"></div>
+          <div class="form-field"><label for="customerDistrict">Distrito *</label><input id="customerDistrict" required placeholder="Ej. Miraflores"></div>
+          <div class="form-field full"><label for="customerAddress">Dirección de entrega *</label><input id="customerAddress" required autocomplete="street-address" placeholder="Av., calle, número, referencia"></div>
+          <div class="form-field"><label for="deliveryMethod">Entrega</label><select id="deliveryMethod"><option value="delivery">Envío a domicilio</option><option value="pickup">Recojo coordinado</option></select></div>
+          <div class="form-field"><label for="paymentMethod">Método de pago</label><select id="paymentMethod"><option value="transfer">Transferencia (demostración)</option><option value="cash">Pago al recibir (demostración)</option></select></div>
+        </div>
+        <div class="checkout-summary"><span>Total estimado</span><strong id="checkoutTotal">S/ 0.00</strong></div>
+        <button class="button button-dark full-button" type="submit">Confirmar pedido de demostración →</button>
+        <p class="secure-note">No se procesan pagos reales ni se envían datos a un servidor.</p>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Order success -->
+  <dialog class="success-dialog" id="successDialog">
+    <div class="success-content">
+      <div class="success-heart">♡</div>
+      <p class="eyebrow">THANK YOU FOR CHOOSING US</p>
+      <h2>¡Gracias por tu pedido!</h2>
+      <p id="successOrderText">Tu pedido de demostración fue registrado en este navegador.</p>
+      <p class="success-code" id="successOrderCode"></p>
+      <button class="button button-dark full-button" id="successCloseButton" type="button">Seguir explorando</button>
+    </div>
+  </dialog>
+
+  <dialog class="orders-dialog" id="ordersDialog">
+    <button class="dialog-close" type="button" data-close="ordersDialog" aria-label="Cerrar">×</button>
+    <div class="orders-content"><p class="eyebrow">YOUR DEAR HOPE MOMENTS</p><h2>Mis pedidos</h2><div id="ordersList"></div></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="mobile-filter-backdrop" id="mobileFilterBackdrop"></div>
+</body>
+</html>
